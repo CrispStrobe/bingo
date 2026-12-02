@@ -455,6 +455,7 @@ function Game() {
           </button>
         </div>
         <span>{t('foot.hint')}</span>
+        <a href="https://crispstrobe.github.io/impressum.html" lang="de">Impressum</a>
       </footer>
 
       <Confetti active={over} colors={[...ACCENTS.slice(0, 4), '#ffffff']} />
